@@ -11,3 +11,5 @@ I am **Martin Nguyen**, a junior computer science student who is *very* passiona
 One program can take an idea and make it run. That is still the part I like most.
 
 [UCSD Computer Science and Engineering](https://cse.ucsd.edu/)
+
+[More about me](./about)
